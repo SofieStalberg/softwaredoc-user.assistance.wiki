@@ -9,8 +9,14 @@ The calculator can be used to:
 * Multiply numbers
 .....
 
+![](https://github.com/SofieStalberg/softwaredoc-user.assistance/blob/main/kalk.PNG)
+
+The calculator comes with different pre-settings that you can choose, depending on your needs. For ex
+- Standard
+- Scientific
+- Code
+
+It also has tools to convcert currency and different measurements.
 
 In this section, provide the details related to you conceptual information. This allows the users to deep dive into the concept 
 
-### Example
-In this section, provide an example.
